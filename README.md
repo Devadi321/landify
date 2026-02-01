@@ -1,36 +1,55 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Landify - SaaS Landing Page Builder
 
-## Getting Started
+![Landify Demo](https://placehold.co/1200x600/png?text=Landify+Builder+Preview)
+> *Note: Replace the image above with a real screenshot of your builder.*
 
-First, run the development server:
+**Landify** is a powerful "No-Code" editor built with **Next.js 14**, **TypeScript**, and **@dnd-kit**. It demonstrates how to build complex, interactive web applications with drag-and-drop capabilities and code generation mechanics.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## 🚀 Features
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+*   **Drag & Drop Builder**: Seamlessly drag components from the sidebar to the live canvas.
+*   **Live Preview**: "What You See Is What You Get" (WYSIWYG) editing experience.
+*   **Export to Code**: Instantly generate production-ready React/Tailwind code for the page you built.
+*   **Pre-built Blocks**:
+    *   **Hero Sections**: High-conversion headers.
+    *   **Feature Grids**: Clean layouts to showcase product value.
+    *   **Pricing Tables**: Standard SaaS pricing tiers.
+    *   **Call to Action**: High-visibility buttons.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 🛠️ Tech Stack
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+*   **Framework**: [Next.js 14](https://nextjs.org/) (App Router)
+*   **Interactions**: [@dnd-kit/core](https://dndkit.com/) (Best-in-class drag & drop for React)
+*   **Styling**: [Tailwind CSS](https://tailwindcss.com/)
+*   **UI Components**: [Shadcn/UI](https://ui.shadcn.com/)
 
-## Learn More
+## 🏃‍♂️ Getting Started
 
-To learn more about Next.js, take a look at the following resources:
+1.  **Clone the repository**:
+    ```bash
+    git clone https://github.com/yourusername/landify.git
+    cd landify
+    ```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+2.  **Install dependencies**:
+    ```bash
+    npm install
+    ```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+3.  **Run the builder**:
+    ```bash
+    npm run dev
+    ```
 
-## Deploy on Vercel
+4.  **Open your browser**:
+    Navigate to [http://localhost:3000](http://localhost:3000) to start building.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## 📸 Usage
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+1.  **Select a Block**: Choose a component from the left sidebar.
+2.  **Drag to Canvas**: Drop it into the central area.
+3.  **Export**: Click the "Export Code" button to get the source code.
+
+## 📄 License
+
+This project is open source and available under the [MIT License](LICENSE).

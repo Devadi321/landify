@@ -44,11 +44,28 @@
 4.  **Open your browser**:
     Navigate to [http://localhost:3000](http://localhost:3000) to start building.
 
-## 📸 Usage
+## 📘 Detailed Usage Guide
 
-1.  **Select a Block**: Choose a component from the left sidebar.
-2.  **Drag to Canvas**: Drop it into the central area.
-3.  **Export**: Click the "Export Code" button to get the source code.
+### How it Works
+Landify operates on a "Schema-to-UI" approach.
+1.  **Selection**: When you drag an item from the sidebar, the app identifies the `type` (e.g., `hero`, `pricing`).
+2.  **State Upgrade**: Upon dropping, a new unique ID is generated, and the block is added to the `blocks` state array in `page.tsx`.
+3.  **Rendering**: The `<Builder />` component iterates through this array. For each item, it calls a `BlockRenderer` which dynamically imports the correct visual component (e.g., `<HeroBlock />`).
+4.  **Export**: When you click "Export", the `generateCode()` function traverses the same state array and constructs a string of valid React code, injecting the necessary props and imports.
+
+### Use Cases
+
+#### 1. Rapid Prototyping
+Designers and developers can mock up a landing page in seconds to visualize layout without writing code.
+
+#### 2. Learning Tool for React State
+Excellent resource for junior developers to understand:
+*   Complex State Management (Arrays of Objects).
+*   Drag and Drop interactions (`dnd-kit`).
+*   Dynamic Component Rendering.
+
+#### 3. Internal Tooling Base
+Companies can fork this to build their own "Page Builders" for marketing teams, allowing non-technical staff to update website content safely.
 
 ## 📄 License
 

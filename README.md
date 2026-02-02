@@ -1,4 +1,4 @@
-# Landify - SaaS Landing Page Builder
+# Landify - SaaS Landing Page Builder [![Maintenance](https://img.shields.io/badge/Maintained%3F-yes-green.svg)](https://github.com/Devadi321/landify/graphs/commit-activity)
 
 ![Landify Demo](https://placehold.co/1200x600/png?text=Landify+Builder+Preview)
 > *Note: Replace the image above with a real screenshot of your builder.*
